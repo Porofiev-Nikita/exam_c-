@@ -1,0 +1,14 @@
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\tasks_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\tasks_2.AssemblyInfoInputs.cache
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\tasks_2.AssemblyInfo.cs
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\tasks_2.csproj.CoreCompileInputs.cache
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\bin\Debug\net10.0\tasks_2.exe
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\bin\Debug\net10.0\tasks_2.deps.json
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\bin\Debug\net10.0\tasks_2.runtimeconfig.json
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\bin\Debug\net10.0\tasks_2.dll
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\bin\Debug\net10.0\tasks_2.pdb
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\tasks_2.dll
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\refint\tasks_2.dll
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\tasks_2.pdb
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\tasks_2.genruntimeconfig.cache
+C:\Users\Nik\Desktop\DolgamNET\Piskaev\С#\tasks_2\obj\Debug\net10.0\ref\tasks_2.dll
